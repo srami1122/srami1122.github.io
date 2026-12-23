@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sebastian Ramirez | Aerospace Engineering</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Semi+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5f7;--ink:#101b2b;--mute:#4d5a6b;--line:#c5cdd8;--accent:#1d5fd1}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1624;--ink:#e8edf4;--mute:#a3b0c2;--line:#2b3a52;--accent:#7fb0ff}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 1.06rem/1.6 Barlow,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:'Barlow Semi Condensed',Barlow,sans-serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(3rem,10vw,6.5rem)}
+h2{font-size:2.3rem;margin-bottom:24px}
+h3{font-size:1.5rem;margin-bottom:6px}
+a{color:var(--accent);text-underline-offset:3px}
+nav{display:flex;justify-content:flex-end;gap:24px;padding-top:20px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--accent)}
+header{padding:12vh 0 56px}
+header p{font-size:1.35rem;max-width:36ch;margin-top:16px;color:var(--mute)}
+.block{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:48px}
+.block div{background:var(--bg);padding:12px 16px}
+.block span{display:block;color:var(--mute);font-size:.9rem}
+section,footer{padding:64px 0;border-top:1px solid var(--line)}
+p{max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin:28px 0 56px}
+img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#fff}
+.whole{object-fit:contain}
+figcaption,small{display:block;color:var(--mute);font-size:.95rem;padding-top:8px}
+.job{margin-bottom:32px}
+ul{padding-left:20px;max-width:70ch}
+dt{font-weight:500}dd{color:var(--mute);margin-bottom:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Sebastian Ramirez</h1>
+<p>Aerospace engineering student with hands-on experience in CAD, CAM and CNC machining.</p>
+<div class="block">
+<div><span>School</span>UC Davis, B.S. Aerospace Science and Engineering</div>
+<div><span>Graduating</span>June 2029 (expected)</div>
+<div><span>Tools</span>SolidWorks, MasterCam, MATLAB, Python</div>
+<div><span>Location</span>Davis, CA</div>
+</div>
+</header>
+<main>
+<section id="projects">
+<h2>Projects</h2>
+<h3>CNC production machining, summer 2026</h3>
+<p>At Precision Milling I programmed, set up and ran 3-axis and 4-axis CNC machines. This sequence shows a part made on Haas 3-axis mills, five at a time.</p>
+<div class="grid">
+<figure><img src="images/inspect.jpg" alt="Hand holding a strip of machined parts"><figcaption>Inspecting the part after the first operation.</figcaption></figure>
+<figure><img src="images/fixtures.jpg" alt="Five vises set up in a mill"><figcaption>Setup for operations 2 and 3, holding five parts at once.</figcaption></figure>
+<figure><img src="images/cutoff.jpg" alt="Leftover stock in the mill"><figcaption>Remaining stock after the cut that separates one strip into five parts.</figcaption></figure>
+<figure><img src="images/part.jpg" alt="Finished square metal part"><figcaption>A finished part.</figcaption></figure>
+</div>
+<h3>Motorized weir gate, ENG 003 final project, 2025</h3>
+<p>A 3D-printed water gate raised by a motor and string. I defined its constraints, prototyped it, revised the design and prepared the print layout that let our team make four gates at once.</p>
+<div class="grid">
+<figure><img class="whole" src="images/sketch.jpg" alt="Hand sketch of the gate system"><figcaption>Initial concept and constraints.</figcaption></figure>
+<figure><img src="images/gate-proto.jpg" alt="Black and pink printed gate prototype"><figcaption>First prototype. Its dimensions were off and it did not hold the acrylic panels correctly.</figcaption></figure>
+<figure><img src="images/gate-final.jpg" alt="Red gates installed in an acrylic channel"><figcaption>Final string-and-motor design, installed for testing.</figcaption></figure>
+<figure><img class="whole" src="images/slicer.jpg" alt="Print layout of four gates"><figcaption>Print layout balancing thinner walls for print time against strength under water load.</figcaption></figure>
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="job"><h3>CNC Machinist and CAM Programmer</h3><small>Precision Milling Inc., La Verne, CA. June to September 2026</small>
+<ul><li>Produced about 10,000 parts across 7 distinct components, to tolerances as tight as ±0.002 in.</li><li>Turned 2D and 3D designs into optimized G-code with MasterCam, reducing machining time and material waste.</li><li>Interpreted engineering drawings and GD&amp;T specifications.</li></ul></div>
+<div class="job"><h3>Coffee Lab Student Assistant</h3><small>UC Davis. September 2025 to June 2026</small><p>Troubleshot and repaired lab equipment and advised professors and TAs on fixes.</p></div>
+<div class="job"><h3>Lifeguard Manager and Swim Instructor</h3><small>Premier Aquatics, Covina, CA. May to August 2025</small><p>Led and trained a lifeguard team, handled scheduling and coordinated incident response.</p></div>
+<div class="job"><h3>Swim Instructor, Lifeguard and Coach</h3><small>Blueray Aquatics, Covina, CA. June 2023 to September 2024</small><p>Taught swimmers ages 4 to 15, leading classes of six.</p></div>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Manufacturing</dt><dd>3-axis and 4-axis CNC, engine lathes, mills, 3D printing, laser cutting</dd>
+<dt>CAD/CAM</dt><dd>SolidWorks (models, assemblies, drawings), MasterCam</dd>
+<dt>Data</dt><dd>MATLAB and Python for data collection and processing</dd>
+<dt>Leadership</dt><dd>Team supervision, training and operations</dd>
+</dl>
+</section>
+</main>
+<footer id="contact">
+<h2>Contact</h2>
+<p>Email me at <a href="mailto:sebramirez@ucdavis.edu">sebramirez@ucdavis.edu</a>.</p>
+</footer>
+</div>
+</body>
+</html>
